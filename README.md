@@ -1,4 +1,4 @@
-Hi, I'm Prathamesh. I'm a Staff Software Engineer at Pinterest, where I work on Android and platform, and I've been building software for over 16 years.
+I'm a Staff Software Engineer at Pinterest, where I work on Android and platform, and I've been building software for over 16 years.
 
 I'm a software engineering enthusiast at heart. I've built a range of mobile apps for Android and iOS, and lately I've been dabbling in PWAs. These days I mostly build tooling with AI, for my own use and for anyone else running a homelab. I write about all of it at [prathamesh.dev](https://prathamesh.dev).
 
