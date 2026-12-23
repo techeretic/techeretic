@@ -9,6 +9,7 @@ I'm a software engineering enthusiast at heart. I've built a range of mobile app
 - **[Maker Workshop](https://github.com/techeretic/maker-workshop)**: type an idea, pick a picture, get a print-ready 3D model. A family 3D-printing page that runs on one home GPU.
 - **[llm-bench](https://github.com/techeretic/llm-bench)**: speed and quality benchmarks for self-hosted LLMs on vLLM and llama.cpp.
 - **[SevenRack](https://sevenrack.com)**: a scorekeeper and word checker for word-tile board games, which I built with my kids. On the [App Store](https://apps.apple.com/us/app/sevenrack-word-scorekeeper/id6839427486).
+- **[WindTunnel](https://tunnel.prathamesh.dev)**: draw on a shape, test it in a real fluid simulation and try to beat its drag. In beta on [iPhone and iPad](https://testflight.apple.com/join/mMbKxhvj) and [Android](https://tunnel.prathamesh.dev/#android).
 - **[LevelingStaggeredGrid](https://github.com/techeretic/LevelingStaggeredGrid)**: how to close the gaps in a Jetpack Compose staggered grid that mixes full-width and single-column items.
 
 ## Find me
